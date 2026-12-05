@@ -16,13 +16,13 @@ These are working versions, not yet published. When someone asks how to cite a p
 | The_Dual_Lens_Principle_Methodological_Layer.md | Methodological Layer, English | r15 |
 | Solo_Decision_Architecture_SDA_Framework.md | SDA, English | r13 |
 | Business_Decision_Architecture_BDA_Framework.md | BDA, English | r12 |
-| 2026-12-05_sp-01-introduction-in-spanish_r36.md | Introduction, Spanish | r36 |
-| 2026-12-05_sp-01-proposal-in-spanish_r15.md | Proposal, Spanish | r15 |
-| 2026-12-05_sp-01-diagnostic-layer-in-spanish_r22.md | Diagnostic Layer, Spanish | r22 |
-| 2026-12-05_sp-01-methodological-layer-in-spanish_r24.md | Methodological Layer, Spanish | r24 |
-| 2026-12-05_sp-01-adi-framework-paper-in-spanish_r22.md | SDA, Spanish | r22 |
-| 2026-12-05_sp-01-ado-framework-paper-in-spanish_r21.md | BDA, Spanish | r21 |
-| english-spanish-glossary.md | English and Spanish glossary | r23 |
+| 2026-12-05_sp-01-introduction-in-spanish_r37.md | Introduction, Spanish | r37 |
+| 2026-12-05_sp-01-proposal-in-spanish_r16.md | Proposal, Spanish | r16 |
+| 2026-12-05_sp-01-diagnostic-layer-in-spanish_r23.md | Diagnostic Layer, Spanish | r23 |
+| 2026-12-05_sp-01-methodological-layer-in-spanish_r25.md | Methodological Layer, Spanish | r25 |
+| 2026-12-05_sp-01-adi-framework-paper-in-spanish_r23.md | SDA, Spanish | r23 |
+| 2026-12-05_sp-01-ado-framework-paper-in-spanish_r22.md | BDA, Spanish | r22 |
+| english-spanish-glossary.md | English and Spanish glossary | r26 |
 
 How you answer:
 

@@ -14,13 +14,13 @@ These are the authors' working versions of the six papers, in English and Spanis
 | Methodological Layer, English | r15 | 50fb0a1e9bc598129edc5cbe6ce25210 |
 | SDA, English | r13 | 0f6cbcdb968648f7ed727fdd80b404c8 |
 | BDA, English | r12 | 5461c08da30afcae23c93f4fe4575496 |
-| Introduction, Spanish | r36 | bc78e51acdb4c861a65b5dc287e7310a |
-| Proposal, Spanish | r15 | 16c30cc6379787a4b0995128f735201e |
-| Diagnostic Layer, Spanish | r22 | e3116a5902a2c6a4d390503eb8d5e9f3 |
-| Methodological Layer, Spanish | r24 | 4ed602e0e412c616bdbdb385617c584a |
-| SDA, Spanish | r22 | c442d8fd1f9e44a7b4a71c9cf583487c |
-| BDA, Spanish | r21 | cdc00c7b1453d67a1d82c29496a66bbf |
-| English and Spanish glossary | r23 | a46278583fb3453c77a4fbc9f19bd271 |
+| Introduction, Spanish | r37 | b31a8d91ded361855e46c63b9e238e0c |
+| Proposal, Spanish | r16 | 8cf10929eb3f229a99097ad763746d96 |
+| Diagnostic Layer, Spanish | r23 | 069efaf664bf4dd7cc4423afc0631e58 |
+| Methodological Layer, Spanish | r25 | 56f0a8469572ff12ef6d8c5aad6da37e |
+| SDA, Spanish | r23 | 3e4c754014a3db8035aa95fb87ddcc98 |
+| BDA, Spanish | r22 | f0130450ca1359b600b32890df4e5fa0 |
+| English and Spanish glossary | r26 | a0a3da36e5655d35cafa220cda860436 |
 
 ## The versions published on 20 November 2026
 
