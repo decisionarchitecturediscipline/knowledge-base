@@ -8,19 +8,19 @@ These are the authors' working versions of the six papers, in English and Spanis
 
 | Source | Revision | MD5 |
 |---|---|---|
-| Introduction, English | r20 | ee18365d30fe32e3d1f9564e31a42d7c |
-| Proposal, English | r12 | 40fc4900a041c0b6f4ccb218a1632e1d |
-| Diagnostic Layer, English | r17 | 7e2dfe3f0e63c8dd1fadbc04e9b2afff |
-| Methodological Layer, English | r15 | 50fb0a1e9bc598129edc5cbe6ce25210 |
-| SDA, English | r13 | 0f6cbcdb968648f7ed727fdd80b404c8 |
-| BDA, English | r12 | 5461c08da30afcae23c93f4fe4575496 |
-| Introduction, Spanish | r37 | b31a8d91ded361855e46c63b9e238e0c |
-| Proposal, Spanish | r16 | 8cf10929eb3f229a99097ad763746d96 |
-| Diagnostic Layer, Spanish | r23 | 069efaf664bf4dd7cc4423afc0631e58 |
-| Methodological Layer, Spanish | r25 | 56f0a8469572ff12ef6d8c5aad6da37e |
-| SDA, Spanish | r23 | 3e4c754014a3db8035aa95fb87ddcc98 |
-| BDA, Spanish | r22 | f0130450ca1359b600b32890df4e5fa0 |
-| English and Spanish glossary | r26 | a0a3da36e5655d35cafa220cda860436 |
+| Introduction, English | r33 | 28e5320d48f24ff9ad3eb7216b9968af |
+| Proposal, English | r29 | ad399f0fade69c60b56dde6fcf3a48b0 |
+| Diagnostic Layer, English | r33 | 6bda9e13e0ce5d25c4ab1bf369af47e2 |
+| Methodological Layer, English | r26 | 9b88daa3028d2679cd7e0392254de6a5 |
+| SDA, English | r23 | 4f400abab78210f6c1d256b7cc88af24 |
+| BDA, English | r21 | 55e5ad48a70d525aa265b35686c75f58 |
+| Introduction, Spanish | r47 | 15ac14299b97c40b7be22d9f197cd1aa |
+| Proposal, Spanish | r30 | 75788a75090e1626b64dea38b28c2a58 |
+| Diagnostic Layer, Spanish | r34 | f7dea78462d2ce4f87e6c41242a85f9d |
+| Methodological Layer, Spanish | r37 | 05f6527734038ff6c69ae27187782a4a |
+| SDA, Spanish | r33 | 01cb0f7fb033a4e38ce6011c54ff61cb |
+| BDA, Spanish | r33 | b68deefd69c4553af8cc13af585b3c87 |
+| English and Spanish glossary | r33 | 8b6c3d30b6d7b3fc5451c007bc6ab47f |
 
 ## The versions published on 20 November 2026
 
