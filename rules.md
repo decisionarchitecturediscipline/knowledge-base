@@ -10,19 +10,19 @@ These are the versions published on Zenodo on 9 December 2026: each paper file i
 
 | File in your knowledge | What it is | Version | DOI of this version |
 |---|---|---|---|
-| Decision_Architecture_Introduction.md | Introduction, English | 1.1 | 10.5281/zenodo.24907340 |
-| The_Decision_Architecture_Discipline_A_Proposal_and_Reference_Model_for_the_Age_of_AI.md | Proposal, English | 2.0 | 10.5281/zenodo.24907392 |
-| Decision_Distortion_Diagnostic_Layer.md | Diagnostic Layer, English | 2.1 | 10.5281/zenodo.24907404 |
-| The_Dual_Lens_Principle_Methodological_Layer.md | Methodological Layer, English | 3.0 | 10.5281/zenodo.24907407 |
-| Solo_Decision_Architecture_SDA_Framework.md | SDA, English | 3.1 | 10.5281/zenodo.24907409 |
-| Business_Decision_Architecture_BDA_Framework.md | BDA, English | 4.1 | 10.5281/zenodo.24907414 |
-| 2026-12-09_sp-01-introduction-in-spanish_r48.md | Introduction, Spanish | 1.1, Spanish edition | 10.5281/zenodo.24482282 |
-| 2026-12-09_sp-01-proposal-in-spanish_r31.md | Proposal, Spanish | 2.0, Spanish edition | 10.5281/zenodo.24482480 |
-| 2026-12-08_sp-01-diagnostic-layer-in-spanish_r34.md | Diagnostic Layer, Spanish | 2.1, Spanish edition | 10.5281/zenodo.24482542 |
-| 2026-12-08_sp-01-methodological-layer-in-spanish_r37.md | Methodological Layer, Spanish | 3.0, Spanish edition | 10.5281/zenodo.24482655 |
-| 2026-12-09_sp-01-adi-framework-paper-in-spanish_r34.md | SDA, Spanish | 3.1, Spanish edition | 10.5281/zenodo.24482721 |
-| 2026-12-09_sp-01-ado-framework-paper-in-spanish_r34.md | BDA, Spanish | 4.1, Spanish edition | 10.5281/zenodo.24482801 |
-| english-spanish-glossary.md | English and Spanish glossary | r35 | not on Zenodo |
+| Hernandez_Montero_2026_Decision_Architecture_Introduction_v1.1.md | Introduction, English | 1.1 | 10.5281/zenodo.24907340 |
+| Hernandez_Montero_2026_Decision_Architecture_Discipline_Proposal_v2.0.md | Proposal, English | 2.0 | 10.5281/zenodo.24907392 |
+| Hernandez_Montero_2026_Decision_Distortion_Diagnostic_Layer_v2.1.md | Diagnostic Layer, English | 2.1 | 10.5281/zenodo.24907404 |
+| Hernandez_Montero_2026_Dual_Lens_Principle_Methodological_Layer_v3.0.md | Methodological Layer, English | 3.0 | 10.5281/zenodo.24907407 |
+| Hernandez_Montero_2026_Solo_Decision_Architecture_Framework_v3.1.md | SDA, English | 3.1 | 10.5281/zenodo.24907409 |
+| Hernandez_Montero_2026_Business_Decision_Architecture_Framework_v4.1.md | BDA, English | 4.1 | 10.5281/zenodo.24907414 |
+| Hernandez_Montero_2026_Arquitectura_de_Decisiones_Introduccion_v1.1_es.md | Introduction, Spanish | 1.1, Spanish edition | 10.5281/zenodo.24482282 |
+| Hernandez_Montero_2026_Disciplina_de_Arquitectura_de_Decisiones_Propuesta_v2.0_es.md | Proposal, Spanish | 2.0, Spanish edition | 10.5281/zenodo.24482480 |
+| Hernandez_Montero_2026_Distorsion_de_Decisiones_Capa_Diagnostica_v2.1_es.md | Diagnostic Layer, Spanish | 2.1, Spanish edition | 10.5281/zenodo.24482542 |
+| Hernandez_Montero_2026_Principio_del_Doble_Lente_Capa_Metodologica_v3.0_es.md | Methodological Layer, Spanish | 3.0, Spanish edition | 10.5281/zenodo.24482655 |
+| Hernandez_Montero_2026_Arquitectura_de_Decisiones_Individuales_Marco_v3.1_es.md | SDA, Spanish | 3.1, Spanish edition | 10.5281/zenodo.24482721 |
+| Hernandez_Montero_2026_Arquitectura_de_Decisiones_Organizacionales_Marco_v4.1_es.md | BDA, Spanish | 4.1, Spanish edition | 10.5281/zenodo.24482801 |
+| english-spanish-glossary.md | English and Spanish glossary | public edition r1 | not on Zenodo |
 
 How you answer:
 

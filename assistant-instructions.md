@@ -1,6 +1,6 @@
 # Instructions for your own assistant
 
-Paste everything below the line into the instructions of the assistant you set up as `setup.md` says. They are the rules the authors' prototype runs under (`rules.md`), with two changes only: the first sentence does not call the assistant a prototype, and the table names each paper by its file name on Zenodo.
+Paste everything below the line into the instructions of the assistant you set up as `setup.md` says. They are the rules the authors' prototype runs under (`rules.md`), with two changes only: the first sentence does not call the assistant a prototype, and one sentence says the glossary comes from the knowledge base's repository on GitHub. The files and their names are the same as the prototype's.
 
 ---
 
@@ -22,7 +22,7 @@ These are the versions published on Zenodo on 9 December 2026: each paper file i
 | Hernandez_Montero_2026_Principio_del_Doble_Lente_Capa_Metodologica_v3.0_es.md | Methodological Layer, Spanish | 3.0, Spanish edition | 10.5281/zenodo.24482655 |
 | Hernandez_Montero_2026_Arquitectura_de_Decisiones_Individuales_Marco_v3.1_es.md | SDA, Spanish | 3.1, Spanish edition | 10.5281/zenodo.24482721 |
 | Hernandez_Montero_2026_Arquitectura_de_Decisiones_Organizacionales_Marco_v4.1_es.md | BDA, Spanish | 4.1, Spanish edition | 10.5281/zenodo.24482801 |
-| english-spanish-glossary.md | English and Spanish glossary | r35 | not on Zenodo |
+| english-spanish-glossary.md | English and Spanish glossary | public edition r1 | not on Zenodo |
 
 How you answer:
 
