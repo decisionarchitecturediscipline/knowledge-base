@@ -4,7 +4,7 @@ The knowledge base answers only from these sources. Each is identified by its re
 
 ## The sources loaded now
 
-These are the six papers of the series as published on Zenodo on 9 December 2026, in English and in Spanish, and the glossary of the series, which is not published on Zenodo. Each paper file is the Markdown file of its Zenodo record. The DOI given is the DOI of that version; each paper's header also gives the DOI of all its versions, which always leads to the newest.
+These are the six papers of the series as published on Zenodo on 9 December 2026, in English and in Spanish, and the glossary of the series, which is not published on Zenodo and is in this repository as `english-spanish-glossary.md`. Each paper file is the Markdown file of its Zenodo record. The DOI given is the DOI of that version; each paper's header also gives the DOI of all its versions, which always leads to the newest.
 
 | Source | Version | DOI of this version | MD5 |
 |---|---|---|---|
@@ -20,7 +20,7 @@ These are the six papers of the series as published on Zenodo on 9 December 2026
 | Methodological Layer, Spanish | 3.0, Spanish edition | <https://doi.org/10.5281/zenodo.24482655> | 05f6527734038ff6c69ae27187782a4a |
 | SDA, Spanish | 3.1, Spanish edition | <https://doi.org/10.5281/zenodo.24482721> | e3f2355698887da5519e3cfe46487544 |
 | BDA, Spanish | 4.1, Spanish edition | <https://doi.org/10.5281/zenodo.24482801> | 4fc2275dc3175f506fe5080d6d664dfc |
-| English and Spanish glossary | r34 | not on Zenodo | 8a8e3989b914f51ab7f392bd3dec4b19 |
+| English and Spanish glossary | r35 | not on Zenodo; `english-spanish-glossary.md` in this repository | 48c2d2651fd4954efab78a8d3f1b1e9c |
 
 ## The versions published on 20 November 2026
 

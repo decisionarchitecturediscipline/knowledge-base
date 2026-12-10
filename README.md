@@ -15,7 +15,7 @@ The six papers of the series in English and in Spanish and the English and Spani
 - Solo Decision Architecture (SDA) Framework
 - Business Decision Architecture (BDA) Framework
 
-Each source is listed with its version and checksum in `sources.md`. The knowledge base names the version behind every answer: the published version on Zenodo where there is one, and the working version until then. When the *Decision Architecture Reference Model: Conceptual Metamodel and Specification* is released, the knowledge base takes its rules and definitions from it as well.
+Each source is listed with its version and checksum in `sources.md`. The papers are the versions published on Zenodo on 9 December 2026, and the knowledge base names the version behind every answer. The glossary, which is not published on Zenodo, is in this repository as `english-spanish-glossary.md`. When the *Decision Architecture Reference Model: Conceptual Metamodel and Specification* is released, the knowledge base takes its rules and definitions from it as well.
 
 ## How it answers
 
@@ -28,6 +28,10 @@ Each source is listed with its version and checksum in `sources.md`. The knowled
 - Without recommending any product or service.
 
 The full rules are in `rules.md`, and the questions it is tested on, with their expected answers and sources, are in `test-questions.md`.
+
+## Use it in your own assistant
+
+Until it answers in public, you can set it up in any AI assistant that takes files and instructions: `setup.md` gives the thirteen files with their download addresses and checksums, and `assistant-instructions.md` the instructions to paste.
 
 ## Who holds it
 

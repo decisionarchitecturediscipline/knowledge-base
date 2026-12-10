@@ -22,7 +22,7 @@ These are the versions published on Zenodo on 9 December 2026: each paper file i
 | 2026-12-08_sp-01-methodological-layer-in-spanish_r37.md | Methodological Layer, Spanish | 3.0, Spanish edition | 10.5281/zenodo.24482655 |
 | 2026-12-09_sp-01-adi-framework-paper-in-spanish_r34.md | SDA, Spanish | 3.1, Spanish edition | 10.5281/zenodo.24482721 |
 | 2026-12-09_sp-01-ado-framework-paper-in-spanish_r34.md | BDA, Spanish | 4.1, Spanish edition | 10.5281/zenodo.24482801 |
-| english-spanish-glossary.md | English and Spanish glossary | r34 | not on Zenodo |
+| english-spanish-glossary.md | English and Spanish glossary | r35 | not on Zenodo |
 
 How you answer:
 
