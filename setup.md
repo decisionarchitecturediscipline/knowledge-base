@@ -20,7 +20,7 @@ The twelve papers are the Markdown files of their Zenodo records, published on 9
 | Methodological Layer, Spanish | 3.0, Spanish edition | <https://zenodo.org/records/24482655/files/Hernandez_Montero_2026_Principio_del_Doble_Lente_Capa_Metodologica_v3.0_es.md?download=1> | 05f6527734038ff6c69ae27187782a4a |
 | SDA, Spanish | 3.1, Spanish edition | <https://zenodo.org/records/24482721/files/Hernandez_Montero_2026_Arquitectura_de_Decisiones_Individuales_Marco_v3.1_es.md?download=1> | e3f2355698887da5519e3cfe46487544 |
 | BDA, Spanish | 4.1, Spanish edition | <https://zenodo.org/records/24482801/files/Hernandez_Montero_2026_Arquitectura_de_Decisiones_Organizacionales_Marco_v4.1_es.md?download=1> | 4fc2275dc3175f506fe5080d6d664dfc |
-| English and Spanish glossary | public edition r1 | [`english-spanish-glossary.md`](english-spanish-glossary.md), in this repository | ebf0fdfc05886031cc0163d6f4eed57a |
+| English and Spanish glossary | public edition r3 | [`english-spanish-glossary.md`](english-spanish-glossary.md), in this repository | b21f89917a9afef25be36e98b4c4d675 |
 
 ## 2. Set up the assistant
 

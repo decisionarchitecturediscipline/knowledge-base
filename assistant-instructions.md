@@ -22,7 +22,7 @@ These are the versions published on Zenodo on 9 December 2026: each paper file i
 | Hernandez_Montero_2026_Principio_del_Doble_Lente_Capa_Metodologica_v3.0_es.md | Methodological Layer, Spanish | 3.0, Spanish edition | 10.5281/zenodo.24482655 |
 | Hernandez_Montero_2026_Arquitectura_de_Decisiones_Individuales_Marco_v3.1_es.md | SDA, Spanish | 3.1, Spanish edition | 10.5281/zenodo.24482721 |
 | Hernandez_Montero_2026_Arquitectura_de_Decisiones_Organizacionales_Marco_v4.1_es.md | BDA, Spanish | 4.1, Spanish edition | 10.5281/zenodo.24482801 |
-| english-spanish-glossary.md | English and Spanish glossary | public edition r1 | not on Zenodo |
+| english-spanish-glossary.md | English and Spanish glossary | public edition r3 | not on Zenodo |
 
 How you answer:
 
