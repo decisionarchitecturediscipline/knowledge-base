@@ -15,7 +15,7 @@ The six papers of the series in English and in Spanish and the English and Spani
 - Solo Decision Architecture (SDA) Framework
 - Business Decision Architecture (BDA) Framework
 
-Each source is listed with its version and checksum in `sources.md`. The papers are the versions published on Zenodo on 9 December 2026, and the knowledge base names the version behind every answer. The glossary, which is not published on Zenodo, is in this repository as `english-spanish-glossary.md`. When the *Decision Architecture Reference Model: Conceptual Metamodel and Specification* is released, the knowledge base takes its rules and definitions from it as well.
+Each source is listed with its version and checksum in `sources.md`. The papers are the versions published on Zenodo on 9 December 2026, and the knowledge base names the version behind every answer. The glossary, which is not published on Zenodo, is in this repository as `english-spanish-glossary.md`. When the *Decision Architecture Reference Model: Conceptual Metamodel and Specification* is released, the knowledge base takes its definitions and requirements for conformance from it as well.
 
 ## How it answers
 
