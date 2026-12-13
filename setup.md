@@ -1,10 +1,10 @@
 # Use the knowledge base in your own assistant
 
-The knowledge base does not yet answer questions in public. Until it does, you can set it up yourself in any AI assistant that lets you add files to its knowledge and give it instructions, for example a Claude Project, which is what the authors test it with. It then answers from the same thirteen files and under the same rules as the authors' prototype.
+The knowledge base does not yet answer questions in public. Until it does, you can set it up yourself in any AI assistant that lets you add files to its knowledge and give it instructions, for example a Claude Project, which is what the authors test it with. It then answers from the same fourteen files and under the same rules as the authors' prototype.
 
-## 1. Download the thirteen files
+## 1. Download the fourteen files
 
-The twelve papers are the Markdown files of their Zenodo records, published on 9 December 2026. The glossary is in this repository. Check each file against its MD5 if you can.
+The twelve papers are the Markdown files of their Zenodo records, published on 9 December 2026. The glossary is in this repository. The Reference Model 1.0 is on the discipline's site. Check each file against its MD5 if you can.
 
 | Source | Version | Download | MD5 |
 |---|---|---|---|
@@ -21,11 +21,12 @@ The twelve papers are the Markdown files of their Zenodo records, published on 9
 | SDA, Spanish | 3.1, Spanish edition | <https://zenodo.org/records/24482721/files/Hernandez_Montero_2026_Arquitectura_de_Decisiones_Individuales_Marco_v3.1_es.md?download=1> | e3f2355698887da5519e3cfe46487544 |
 | BDA, Spanish | 4.1, Spanish edition | <https://zenodo.org/records/24482801/files/Hernandez_Montero_2026_Arquitectura_de_Decisiones_Organizacionales_Marco_v4.1_es.md?download=1> | 4fc2275dc3175f506fe5080d6d664dfc |
 | English and Spanish glossary | public edition r12 | [`english-spanish-glossary.md`](english-spanish-glossary.md), in this repository | 39ccb466e2b1673f735a2e3e15e8fe74 |
+| Decision Architecture Reference Model | 1.0 | <https://decisionarchitecturediscipline.org/reference-model/1.0/decision-architecture-reference-model-1.0.md> | 4865b967683617876f20299e459bb432 |
 
 ## 2. Set up the assistant
 
 1. Create a new project or workspace in your assistant, for this knowledge base only.
-2. Add the thirteen files to its knowledge, and nothing else.
+2. Add the fourteen files to its knowledge, and nothing else.
 3. Paste the instructions in [`assistant-instructions.md`](assistant-instructions.md), from the line down, as its instructions.
 
 ## 3. Check it
