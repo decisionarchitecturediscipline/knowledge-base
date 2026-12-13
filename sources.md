@@ -21,7 +21,7 @@ These are the six papers of the series as published on Zenodo on 9 December 2026
 | SDA, Spanish | 3.1, Spanish edition | <https://doi.org/10.5281/zenodo.24482721> | e3f2355698887da5519e3cfe46487544 |
 | BDA, Spanish | 4.1, Spanish edition | <https://doi.org/10.5281/zenodo.24482801> | 4fc2275dc3175f506fe5080d6d664dfc |
 | English and Spanish glossary | public edition r12 | not on Zenodo; `english-spanish-glossary.md` in this repository | 39ccb466e2b1673f735a2e3e15e8fe74 |
-| Decision Architecture Reference Model | 1.0 | not on Zenodo; <https://decisionarchitecturediscipline.org/reference-model/1.0/> | 4865b967683617876f20299e459bb432 |
+| Decision Architecture Reference Model | 1.0, text corrected on 13 December 2026 | not on Zenodo; <https://decisionarchitecturediscipline.org/reference-model/1.0/> | 860992f01ca19a32f253c4f5d227ea37 |
 
 ## The versions published on 20 November 2026
 
