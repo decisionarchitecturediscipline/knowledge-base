@@ -1,12 +1,12 @@
-# English-Spanish glossary of the Decision Architecture Discipline series, public edition r3
+# English-Spanish glossary of the Decision Architecture Discipline series, public edition r12
 
-Date: 10 December 2026. Public edition r3.
+Date: 12 December 2026. Public edition r12.
 
 ## What this glossary is
 
 This glossary pairs each English term of the Decision Architecture Discipline series with the Spanish term the Spanish editions use for it. It is a guide to the series' terms, not a set of definitions: the Proposal, *The Decision Architecture Discipline: A Proposal and Reference Model for the Age of AI*, holds the definitions, and each paper defers to it. A paper uses the terms it needs, and none has to carry them all.
 
-It follows the twelve papers of the series published on Zenodo on 9 December 2026, the six English papers and their six Spanish editions, and holds every entry of the series' working glossary of 10 December 2026, with the same English and Spanish terms and the same status.
+It follows the twelve papers of the series published on Zenodo on 9 December 2026, the six English papers and their six Spanish editions, and holds every entry of the series' working glossary of 11 December 2026, with the same English and Spanish terms and the same status.
 
 ## What the statuses mean
 
@@ -15,7 +15,7 @@ It follows the twelve papers of the series published on Zenodo on 9 December 202
 - **P, proposed.** Someone has proposed the pairing, and it waits for the authors.
 - **O, open.** A question of concept that no translation can settle; the row records the question and gives no wording.
 
-This edition has 340 rows marked R and 45 marked U, in twelve tables; none is P or O.
+This edition has 385 rows marked R and 47 marked U, in twelve tables; none is P or O.
 
 ## How to read the tables
 
@@ -48,13 +48,15 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | construct; constructs | concepto teórico; conceptos teóricos | **R** |  |
 | field; discipline; doctrine; proposed discipline | campo; disciplina; doctrina; disciplina propuesta | **R** |  |
 | Solo Decision Architecture (SDA) | Arquitectura de Decisiones Individuales (ADI); first mention «(ADI; SDA en inglés)» | **R** | Versions published only in English keep «SDA v2.0»; the version of 20 November is «ADI 3.0». |
-| Business Decision Architecture (BDA) | Arquitectura de Decisiones Organizacionales (ADO); first mention «(ADO; BDA en inglés)» | **R** | For organizations with and without profit as their end. «BDA v3.0» keeps its English short name; the version of 20 November is «ADO 4.0». |
+| Business Decision Architecture (BDA) | Arquitectura de Decisiones Organizacionales (ADO); first mention «(ADO; BDA en inglés)» | **R** | For organizations, public or private, for-profit or nonprofit, as the Proposal 2.0 and BDA 4.1 say. «BDA v3.0» keeps its English short name; the version of 20 November is «ADO 4.0». |
 | choice architecture | arquitectura de la elección | **R** | Each Spanish paper has a «Nota de la edición en español» where it first names it. |
 | decision rights | derechos de decisión | **R** | One of the neighbors the Proposal sets apart from decision architecture. |
 | decision process | proceso de decisión | **R** | One of the neighbors the Proposal sets apart from decision architecture. |
 | rules engine | motor de reglas | **R** | One of the neighbors the Proposal sets apart from decision architecture. |
 | organizational design | diseño organizacional | **R** | One of the neighbors the Proposal sets apart from decision architecture. |
 | proposed model | modelo propuesto | **R** | What the Proposal calls BDA: defined, with its requirements stated, its instruments in development and its open questions in the research agenda. |
+| fundamental choice (of a part of the architecture of deciding) | elección fundamental | **R** | The choice each part of the architecture of deciding carries: one that must be settled before decisions flow well, and that would change every decision if it were changed. |
+| routing dimensions | dimensiones de asignación de rutas | **R** | The dimensions by which a decision is routed: the cost of reversal first, the size of the stake second, then novelty and urgency. |
 | decision intelligence | inteligencia de decisiones | **R** |  |
 | architecture; the architectural test | arquitectura; la prueba arquitectónica | **R** |  |
 | separation; the separation axis | separación; el eje de separación | **R** | Separation describes a case: how far the authority, the stake and the consequences are held by different people in it; a party's place on the separation axis is the range its cases cover. |
@@ -68,6 +70,21 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | research agenda; hypothesis | agenda de investigación; hipótesis | **R** | The Proposal numbers its hypotheses in one run; hypothesis 16, "Relations among commitments", was added in its section 13.4 so that hypotheses 9 to 15 keep their numbers. |
 | crosswalk; meta-terms | tabla de correspondencias; metatérminos | **R** |  |
 | conformance; supersedes | conformidad; sustituye | **R** |  |
+| claim of conformance | declaración de conformidad | **R** | What a framework or model asserts about meeting the reference model. Kept apart from the conformance statement, the document that makes the claim. |
+| conformance statement | documento de conformidad | **R** | The document through which a claim of conformance is made, published with the model; «declaración de conformidad» is the claim itself. |
+| status (of a model in a conformance statement; of an entry of the Reference Model) | estatus | **R** | «Estado», «condición» and «situación» name other concepts. The Spanish Propuesta already says «estatus» for the status of a text or a name (17 times), and the Capa Diagnóstica twice; the Reference Model uses it for the status of a model. |
+| what binds; to bind (a model) | qué obliga; obligar | **R** | What in the Reference Model a model claiming conformance must follow: the definitions of Part 1, the relations of Part 2 and the requirements of Part 5, groups A and B. |
+| what informs | qué informa | **R** | The parts of the Reference Model that help the reader and bind no one. |
+| entry (of the Reference Model) | entrada | **R** |  |
+| identifier (of an entry) | identificador | **R** | DARM, a letter for the part and four digits; never reused. |
+| field (of an entry) | campo | **R** |  |
+| open; provisional (an entry's status) | abierta; provisional | **R** | An open or provisional entry binds as the published paper it quotes states it. |
+| withdrawn (an entry) | retirada | **R** | A withdrawn entry keeps its identifier and stays in the document, with the date and the reason. |
+| gap (a difference between a paper and a ruling, or between the English and the Spanish, to be corrected) | vacío | **R** | As the Reference Model 1.0 uses it, in its section "What binds". Kept apart from «brecha», the word for a gap between two states. |
+| challenge (to a conformance statement) | impugnación | **R** | DARM-Q-0015. |
+| template (for the conformance statement) | plantilla | **R** | Part 5, group C; it adds no requirement. |
+| the holders of this document | quienes tienen en sus manos este documento | **R** | Those whom "How this document changes" binds, as DARM-Q-0016 says. |
+| what the Reference Model does not cover: a person, a credential, a training program, a piece of software, a concrete architecture | una persona, una credencial, un programa de formación, un producto de software, una arquitectura concreta | **R** | DARM-Q-0001 and DARM-Q-0014. |
 | running case | caso guía | **R** | One case that runs through a paper. |
 | worked case; worked example | caso desarrollado; ejemplo desarrollado | **R** | Neither implies empirical validation. |
 | The Foundational Basis (the BDA paper's section 2) | El fundamento | **R** | The SDA paper's «El fundamento metodológico» stays distinct. |
@@ -92,6 +109,7 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | state; current state | estado; estado actual | **R** |  |
 | present (the moment) | el presente | **R** | The moment that is occurring now, the boundary between the past and the future. |
 | line (a result within a state) | línea | **R** | The general term; a finish line, «línea de llegada», is one kind. |
+| reading (grouping concept) | lectura (concepto de agrupación) | **R** | Groups the situation state analysis, a reading of the current state, and the perspective, a reading of a decision situation. |
 | situation state analysis | análisis del estado de la situación | **R** |  |
 | status quo | statu quo | **R** |  |
 | trigger; the trigger test | desencadenante; la prueba del desencadenante | **R** | Not the tripwire. |
@@ -113,6 +131,7 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | affect | estado afectivo | **R** |  |
 | constraint | restricción | **R** | Not every constraint is a guardrail. |
 | standing commitments | compromisos vigentes | **R** | "Standing" here is not «participación formal». |
+| the floor every case keeps | el mínimo que todo caso conserva | **R** | What a light case keeps of the full case, as the Methodological Layer sets it for every case. |
 | the three stages of an initiative (strategy, planning and action) | momentos | **R** | «Etapas» stays for ECADE. The stages keep their nouns, strategy, planning and action, and the altitudes take adjectives. A stage is not an altitude: "at any stage, a decision case or any of its elements may be examined from the strategic, tactical or executional altitude". |
 | the three altitudes: strategic, tactical and executional | la estratégica, la táctica y la de ejecución; «altitudes estratégica, táctica y de ejecución» | **R** |  |
 | altitude (the word) | altitud; altitudes | **R** | Kept apart from «nivel». |
@@ -148,6 +167,14 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | projection of the default future | proyección del futuro por defecto | **R** |  |
 | decision gap | brecha de decisión | **R** | The finish line read against what the decision must address: not a distance but the conditions the present does not yet support. |
 | the five kinds of statement: the reading of the present, the intention, the projection of the default future, the expectation and what comes about | las cinco clases de enunciado: «Cinco clases de enunciado y de dónde viene cada una» | **R** | A decision case holds statements of five kinds, kept apart because each comes from somewhere different and is tested in a different way; reality is kept apart from the reading of it, and the section does not claim that every confusion is a named failure. |
+| the eight requirements | los ocho requisitos | **R** | What a methodology answering the diagnosis must meet; each names an outcome rather than a feature. |
+| the first requirement: surface the frame before deliberation begins | «Sacar a la luz el planteamiento antes de que empiece la deliberación» | **R** |  |
+| the second requirement: keep a projection of the present from becoming the destination, and settle neither the destination nor the reading of the present until each has been tested against the other | «Impedir que una proyección del presente se convierta en el destino, y no dar por resueltos ni el destino ni la lectura del presente hasta que cada uno se haya puesto a prueba frente al otro» | **R** |  |
+| the third requirement: date and attribute the reading of the present, and audit its assumptions | «Fechar y atribuir la lectura del presente, y auditar sus supuestos» | **R** |  |
+| the fourth requirement: keep AI from setting or shaping the frame and the destination before the decider has stated them | «Impedir que la IA fije o moldee el planteamiento y el destino antes de que quien decide los haya enunciado» | **R** |  |
+| the fifth requirement: name who holds the commitment, with resources and a date | «Nombrar quién sostiene el compromiso, con recursos y una fecha» | **R** |  |
+| the sixth requirement: leave an artifact that can be examined and revised | «Dejar un artefacto que pueda examinarse y modificarse» | **R** |  |
+| the seventh requirement: govern each participant's judgment on its way into a decision, as well as the decision itself | «Gobernar el juicio de cada participante en su camino hacia una decisión, además de la decisión misma» | **R** |  |
 | the eighth requirement: examine the relations among commitments when a commitment is made and when one materially changes | «Examinar las relaciones entre compromisos cuando se asume un compromiso y cuando uno cambia de manera sustancial»; in the subsections' titles «Examinar las relaciones entre compromisos» | **R** | Derived from the Diagnostic Layer's failures between cases, in the Methodological Layer's section 2. SDA and BDA each answer it in their section 7.8 and the Methodological Layer in its section 9.8, with the depth "in proportion to what is at stake", «en proporción a lo que está en juego». |
 | relations among commitments: those a commitment must respect (BOUNDS), those it depends on, those it competes with for the same resources and those it would weaken | las relaciones entre compromisos: «los que debe respetar, aquellos de los que depende y aquellos con los que compite por los mismos recursos»; «debilitaría» | **R** | What the eighth requirement examines. The Proposal's hypothesis 16, "Relations among commitments", «Las relaciones entre compromisos», tests the requirement. |
 | goal | objetivo | **R** |  |
@@ -158,10 +185,12 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | target: the finish line stays the target; the expected final line is a forecast | meta | **R** | Planning works toward the finish line and revises its forecast. "The finish line stays the target" stands in the Introduction, the Proposal and the Methodological Layer. |
 | expected result (plain words for the expected final line) | resultado esperado | **U** |  |
 | marker | marcador | **R** | One term for what is set in advance; «señal» stays for what brings a case back from a hold, «marca» for a flag. |
+| future line (grouping concept) | línea futura (concepto de agrupación) | **R** | Groups the finish line, the expected final line and the final line. |
 | guardrail | salvaguarda | **R** | Both Introductions now define it as a condition the decider sets, part of the desired future state. |
 | assumption; audited assumptions; resistant assumption | supuesto; supuestos auditados; supuesto resistente | **R** | The papers give them in their own words and do not name them as a list. Their Spanish is «respaldada», «cubierta», «apoyada en un supuesto» and «sin cubrir»; «sin cubrir» has no place in the papers yet. |
 | condition (what must be true for the finish line to be reached) | condición | **R** | What the present lens tests. Distinct from «una condición necesaria» for staying at a stage. |
 | audit (of the conditions) | auditoría | **R** | The act of testing each condition against the reading; see audited assumptions. |
+| bounding condition (grouping concept) | condición limitante (concepto de agrupación) | **R** | Groups the guardrail, the constraint and the standing commitment. |
 | finding | hallazgo | **R** | "On track" is «va según lo previsto». |
 | convergence | convergencia | **R** | Not proof, not the crossing, not the commitment. |
 | non-convergence | no convergencia | **R** |  |
@@ -185,7 +214,7 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | the state of a case "Account captured" | Relato registrado | **R** |  |
 | the other states of a case: Opened; Future drafted; Destination elected; Present read; Converged; Held; Crossed; At the gate; Committed | Abierto; Futuro redactado; Destino elegido; Presente leído; Convergido; En espera; Cruzado; En la puerta; Comprometido | **R** |  |
 | the state of a case "Not reached" (terminal) | No alcanzado; in running text «el caso se cierra como no alcanzado» | **R** |  |
-| the five components: the decision and its scope; the desired future state with its finish line and guardrails; the situation state analysis with audited assumptions, and the projection; the route; the governance conditions | los cinco componentes: la decisión y su alcance; el estado futuro deseado con su línea de llegada y sus salvaguardas; el análisis del estado de la situación con supuestos auditados, y la proyección; la ruta; las condiciones de gobernanza | **R** |  |
+| the five components: the decision and its scope; the desired future state with its finish line and guardrails; the situation state analysis with its audited assumptions, and the projection of the default future; the route; the governance conditions | los cinco componentes: la decisión y su alcance; el estado futuro deseado con su línea de llegada y sus salvaguardas; el análisis del estado de la situación con sus supuestos auditados, y la proyección del futuro por defecto; la ruta; las condiciones de gobernanza | **R** |  |
 | the two kinds of decision case | los dos tipos de caso de decisión | **R** |  |
 | observer | quien observa; quienes observan | **R** |  |
 | first account (the account kept as given) | relato inicial | **U** |  |
@@ -229,6 +258,8 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | committing and acting (v1.0); "committing and setting the conditions for action" (revised) | comprometerse y establecer las condiciones para actuar, both superseded (the next row) | **R** |  |
 | the scope of the discipline: committing and the conditions under which commitments are carried out, reviewed and revised | «comprometerse, y las condiciones en que los compromisos se llevan a cabo, se revisan y se modifican»; short form «comprometerse y las condiciones para llevar a cabo los compromisos» | **R** | The full form stands at the Proposal's statement of its object and the Introduction's scope sentence; the short form, "committing and the conditions for carrying commitments out", stands elsewhere. |
 | carrying out the commitment | ejecución del compromiso; «llevar a cabo el compromiso» | **U** | Distinct from making the commitment («asumir el compromiso»). |
+| short loop | bucle corto | **R** |  |
+| long loop | bucle largo | **R** |  |
 | the date from which the commitment binds | la fecha desde la cual el compromiso obliga | **R** |  |
 | binding act | el acto que obliga | **U** |  |
 
@@ -273,7 +304,7 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | decision roles; front line; leadership team | roles de decisión; primera línea; equipo directivo | **R** | The Introduction says «quienes realizan el trabajo» for the frontline. |
 | input | aporte | **R** |  |
 | an input with an address, a route and an answer | un aporte con destinatario, vía y respuesta | **R** |  |
-| load-bearing input; structural choices | aporte determinante; elecciones estructurales | **R** |  |
+| load-bearing input; load-bearing choices | aporte determinante; elecciones estructurales | **R** |  |
 
 ## Table 6. The artifact, the record and what derives from it
 
@@ -303,7 +334,8 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 |---|---|---|---|
 | bias; heuristics; mental shortcuts | sesgo; heurísticas; atajos mentales | **R** |  |
 | distortion; decision distortion | distorsión; distorsión de decisiones | **R** |  |
-| the definition of distortion: an alteration of the understanding a decision rests on, which comes from something other than an examination of the situation | «una alteración de la comprensión en la que descansa una decisión, alteración que proviene de algo distinto de un examen de la situación» | **R** | Distortion is an alteration of the understanding a decision rests on, as the Introductions and the Proposal say; a decision is distorted when such an alteration reached the commitment. An unsound process is the condition under which an alteration goes unseen; the indicators read that condition. |
+| the definition of decision distortion in the Proposal 2.0 (4.5): the harmful effect on a decision of bias and of the organizational and AI mechanisms the Diagnostic Layer describes | «el efecto dañino que tienen sobre una decisión el sesgo y los mecanismos organizacionales y de la IA que describe la Capa Diagnóstica» | **R** | The series' scope: bias, and the way an organization or an AI system works, both harm decisions. |
+| the definition of distortion in the Diagnostic Layer: an alteration of the understanding a decision rests on, which comes from something other than an examination of the situation | «una alteración de la comprensión en la que descansa una decisión, alteración que proviene de algo distinto de un examen de la situación» | **R** | The Diagnostic Layer gives this definition "as this paper uses the term": distortion is an alteration of the understanding a decision rests on, and a decision is distorted when such an alteration reached the commitment. An unsound process is the condition under which an alteration goes unseen; the indicators read that condition. |
 | The Bottleneck Has Moved | El cuello de botella se ha desplazado | **R** | A heading. |
 | the Three-Body Problem of Decision-Making: Information, Goals, People | el Problema de los Tres Cuerpos de la toma de decisiones: Información, Objetivos, Personas | **R** | An analogy, not a physical model. |
 | the Seven Dimensions of Decision-Making: Perception, Purpose, Art, Science, Process, Uncertainty, Tempo | las Siete Dimensiones de la toma de decisiones: Percepción, Propósito, Arte, Ciencia, Proceso, Incertidumbre, Tempo | **R** |  |
@@ -393,6 +425,8 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | across cases; between cases; across an organization's cases | de un caso a otro; entre casos; en los casos de una organización | **R** | By sense: succession; relation; throughout a set. |
 | the two instruments: organization context assessment; organizational translation architecture | evaluación del contexto organizacional; arquitectura de traducción organizacional | **R** |  |
 | routes: fast, policy, light case, full case | rutas: rápida, de política, caso ligero, caso completo | **R** |  |
+| Decisiontect (the application) | Decisiontect | **U** |  |
+| the Enterprise Reconfiguration | la Reconfiguración de la Organización | **U** |  |
 | policy | política | **R** |  |
 | the Implementation Layer | la Capa de Implementación, in capitals | **R** |  |
 | engineers (one decision), said of decision analysis | construye una sola decisión; «construye una decisión a la vez» | **R** |  |
@@ -403,13 +437,19 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 |---|---|---|---|
 | The account comes first | El relato va primero | **R** |  |
 | Standing is explicit at the commitment | La participación formal es explícita en el compromiso | **R** |  |
-| A decision is reopened only at a stated tripwire or review | Una decisión solo se reabre en una condición de reapertura declarada o en una revisión | **R** |  |
+| A commitment is reopened only at a stated tripwire or review | Un compromiso solo se reabre en una condición de reapertura declarada o en una revisión | **R** |  |
 | Architecture requires governance | La arquitectura requiere gobernanza | **R** |  |
 | Governance requires stated limits of authority | La gobernanza requiere límites de autoridad declarados | **R** |  |
 | The limits require structural enforcement | Los límites requieren garantía estructural de cumplimiento | **R** |  |
 | The principle of AI participation | El principio de participación de la IA | **R** |  |
+| proportionality (a rule for applying the principles) | proporcionalidad | **R** |  |
+| Evidence (a rule for applying the principles) | Evidencia | **R** |  |
+| Precedence (a rule for applying the principles) | Precedencia | **R** |  |
 | the fifteen parts: Purpose; Boundary; Classification; Authority; Seats and stakeholders; Information; Alternatives; Criteria and method; Trigger and window; Commitment; Record; Communication; Execution link; Feedback and review; Evolution | Propósito; Perímetro; Clasificación; Autoridad; Puestos y partes interesadas; Información; Alternativas; Criterios y método; Desencadenante y plazo; Compromiso; Registro; Comunicación; Vínculo con la ejecución; Retroalimentación y revisión; Evolución | **R** |  |
 | the seven elements of the locus: classification; the locus of authority; the standard of quality; the window; the form of commitment and the minimum artifact; the execution link; evolution | clasificación; la sede de la autoridad; el estándar de calidad; el plazo; la forma del compromiso y el artefacto mínimo; el vínculo con la ejecución; evolución | **R** |  |
+| generic relation | relación genérica | **R** | Between a broader concept and a narrower one that is a kind of it. |
+| partitive relation | relación partitiva | **R** | Between a whole and its parts. |
+| associative relation | relación asociativa | **R** | Any other stated connection that matters to the field. |
 | the eighteen relation types: IS-A; PART-OF; REQUIRES; READS; PROJECTS; BOUNDS; OPENS; BLOCKS; LOCKS; REOPENS; HELD-AT; RENDERS; CONTRIBUTES-TO; RESULTS-IN; GOVERNS; RETURNS-TO; DRAWS-FROM; FILTERS | ES-UN-TIPO-DE; PARTE-DE; REQUIERE; LEE; PROYECTA; LIMITA; ABRE; BLOQUEA; FIJA; REABRE; RESIDE-EN; DERIVA-DE; CONTRIBUYE-A; DA-LUGAR-A; RIGE; VUELVE-A; PROVIENE-DE; FILTRA | **R** |  |
 
 ## Table 11. Renderings by sense, and proposals not ruled
@@ -465,6 +505,13 @@ Each table has the columns English, Spanish, Status and Note. In the Spanish col
 | diagram footer, bc-ds.com, Spanish | Arquitectura de Decisiones · bc-ds.com/arquitectura_de_decisiones · Libre para compartir (CC BY 4.0) | **R** |  |
 | diagram footer, decisiontect.com, English and Spanish | Decision Architect · decisiontect.com; Arquitecto de decisiones · decisiontect.com; no licence | **R** |  |
 | figures in the papers | no footer; the caption is set as text in the paper | **R** |  |
+| What binds, and what this document does not cover (a section title) | Qué obliga y qué no abarca este documento | **R** |  |
+| How this document changes (a section title) | Cómo cambia este documento | **R** |  |
+| Which language governs (a paragraph title) | Qué idioma prevalece | **R** |  |
+| What this version supersedes (a section title) | Qué sustituye esta versión | **R** | It follows the Propuesta's «Qué sustituye este artículo». |
+| contents list; index of terms | índice general; índice de términos | **R** |  |
+| front-matter sections | secciones preliminares | **R** |  |
+| the seven field names of an entry: Definition; Defining sentence (es); Kind; Note; Related; Also defined in; Status | Definición; Oración definitoria (es); Tipo; Nota; Relacionados; También definido en; Estatus | **R** |  |
 
 ## About this edition
 
